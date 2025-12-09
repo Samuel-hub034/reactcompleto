@@ -1,0 +1,10 @@
+.about-paragraph {
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+.about-list {
+  list-style-type: disc;
+  margin-left: 20px;
+  line-height: 1.8;
+  color: #555;
+}
